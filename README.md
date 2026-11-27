@@ -1,5 +1,7 @@
 # Slotting Twin
 
+[![CI](https://github.com/vovaddk/slotting-twin/actions/workflows/ci.yml/badge.svg)](https://github.com/vovaddk/slotting-twin/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A small warehouse digital twin for the two decisions a WMS makes over and over:
 
 - **Put-away / slotting**: which storage location should each SKU live in?
